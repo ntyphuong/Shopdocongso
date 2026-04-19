@@ -1,0 +1,297 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6f9;
+}
+
+/* CONTAINER */
+#TrangWeb {
+    max-width: 1200px;
+    margin: 20px auto;
+    background: #fff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* HEADER */
+#PhanDau {
+    background: linear-gradient(90deg, #000, #222);
+    color: #fff;
+    padding: 15px 25px;
+    text-align: right;
+    font-size: 15px;
+}
+
+#PhanDau a {
+    color: #fff;
+    margin-left: 10px;
+    text-decoration: none;
+}
+
+#PhanDau a:hover {
+    color: #ff4d4d;
+}
+
+/* BODY */
+#PhanGiua {
+    display: flex;
+    min-height: 600px;
+}
+
+/* SIDEBAR */
+#BenTrai {
+    width: 230px;
+    background: #111;
+    color: #fff;
+}
+
+#BenTrai h3 {
+    padding: 12px;
+    margin: 0;
+    background: #000;
+    font-size: 13px;
+    text-transform: uppercase;
+    border-bottom: 1px solid #222;
+}
+
+#BenTrai ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#BenTrai ul li a {
+    display: block;
+    padding: 11px 15px;
+    color: #bbb;
+    text-decoration: none;
+    transition: 0.3s;
+    border-left: 3px solid transparent;
+}
+
+#BenTrai ul li a:hover {
+    background: #c00000;
+    color: #fff;
+    border-left: 3px solid #fff;
+}
+
+#BenTrai ul li a.active {
+    background: #c00000;
+    color: #fff;
+    border-left: 3px solid #fff;
+}
+
+/* CONTENT */
+#BenPhai {
+    flex: 1;
+    padding: 25px;
+}
+
+/* TITLE */
+h2 {
+    margin: 0 0 10px;
+}
+
+h3 {
+    margin-top: 25px;
+}
+
+/* DASHBOARD */
+.dashboard {
+    display: flex;
+    gap: 20px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.box {
+    flex: 1;
+    min-width: 200px;
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+}
+
+.box p {
+    font-size: 30px;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+.black { background: #000; }
+.gray { background: #444; }
+.light { background: #888; }
+
+/* CARD ADMIN */
+.product-admin {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.card-admin {
+    width: 190px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    transition: 0.3s;
+    background: #fff;
+    position: relative;
+}
+
+.card-admin:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.card-admin img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+/* SALE BADGE */
+.card-admin::before {
+    content: "SALE";
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: red;
+    color: white;
+    font-size: 10px;
+    padding: 3px 6px;
+    border-radius: 3px;
+}
+
+/* PRICE */
+.old {
+    text-decoration: line-through;
+    color: gray;
+    font-size: 13px;
+}
+
+.new {
+    color: #c00000;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.price {
+    font-weight: bold;
+}
+
+/* FORM */
+input[type=text], 
+input[type=password], 
+select, 
+textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    margin-top: 5px;
+    border-radius: 5px;
+}
+
+/* BUTTON */
+input[type=submit], button {
+    background: #000;
+    color: #fff;
+    border: none;
+    padding: 8px 15px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+input[type=submit]:hover, 
+button:hover {
+    background: #c00000;
+}
+
+/* TABLE */
+table.DanhSach {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table.DanhSach th {
+    background: #000;
+    color: #fff;
+    padding: 10px;
+}
+
+table.DanhSach td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+
+table.DanhSach tr:hover {
+    background: #f9f9f9;
+}
+
+/* QUICK BUTTON */
+.quick a {
+    display: inline-block;
+    margin: 10px 10px 0 0;
+    padding: 10px 15px;
+    background: #000;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.quick a:hover {
+    background: #c00000;
+}
+
+/* FOOTER */
+#PhanCuoi {
+    text-align: center;
+    padding: 15px;
+    background: #000;
+    color: #fff;
+}
+
+/* THÔNG BÁO */
+.ThongBao {
+    color: green;
+    margin-top: 10px;
+}
+
+.ThongBaoLoi {
+    color: red;
+    margin-top: 10px;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 768px) {
+    #PhanGiua {
+        flex-direction: column;
+    }
+
+    #BenTrai {
+        width: 100%;
+    }
+
+    .dashboard {
+        flex-direction: column;
+    }
+}
